@@ -21,3 +21,6 @@ val HintDark = Color(0xFFD9AFAF)
 // Disabled button tones (darker than default M3 + bordered)
 val BloodDisabled = Color(0xFFE4CFCF)
 val BloodDisabledText = Color(0xFF7F3B3B)
+
+// Input field colors
+val BloodInputBackground = BloodSurface
